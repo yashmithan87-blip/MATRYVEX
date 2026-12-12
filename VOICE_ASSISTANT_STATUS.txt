@@ -1,0 +1,28 @@
+MATRYVEX VOICE ASSISTANT INTEGRATION - CURRENT STATUS
+
+Integrated in this package:
+- New Voice Assistant workspace entry.
+- Offline, typed question answering using the bundled MATRYVEX reference data for the eight supported residues.
+- Read-answer-aloud using the device/browser speech synthesis engine and installed voices.
+- Optional microphone input when the browser exposes SpeechRecognition / webkitSpeechRecognition.
+- Language locale mapping for the 23 configured app language choices.
+- Clear status messages and fallbacks when microphone or speech output is unavailable.
+
+Important limitations (do not describe this build as fully offline voice):
+- Typed Q&A is local and does not call the network.
+- Speech synthesis may use an installed local voice, but some devices/browsers may fetch voices or lack the selected language voice.
+- Browser SpeechRecognition is not guaranteed to work offline and may use a remote service.
+- No offline speech-recognition acoustic models or offline TTS model files for the 23 languages are bundled in this package.
+- Therefore fully offline microphone recognition and guaranteed offline speech output for all 23 languages are NOT yet complete.
+- Answers are a small deterministic knowledge helper over the built-in reference data, not a generative AI model and not a substitute for agronomy testing.
+
+To run:
+1. Open PowerShell in the extracted MATRYVEX_COMPLETE_UPDATE\interface folder.
+2. Run: npm.cmd install
+3. Run: npm.cmd run dev
+4. Choose a role, then select Voice Assistant in the left navigation.
+5. For microphone use, grant browser microphone permission. Use HTTPS or localhost.
+
+Platform notes:
+- The text assistant runs in the React web app on Windows and Android browsers/PWA.
+- Actual offline speech recognition requires a compatible local model/runtime on each platform, plus tested model packs per language.

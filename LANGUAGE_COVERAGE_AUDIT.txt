@@ -1,0 +1,30 @@
+MATRYVEX LANGUAGE COVERAGE AUDIT
+
+The selector contains 23 choices: English plus 22 scheduled Indian languages.
+The currently bundled translation catalogues contain the following number of translated source strings:
+
+English: source language (fallback)
+Assamese: 24
+Bengali: 24
+Bodo: 24
+Dogri: 24
+Gujarati: 24
+Hindi: 24
+Kannada: 99
+Kashmiri: 24
+Konkani: 24
+Maithili: 24
+Malayalam: 24
+Manipuri: 24
+Marathi: 24
+Nepali: 24
+Odia: 24
+Punjabi: 24
+Sanskrit: 24
+Santali: 24
+Sindhi: 24
+Tamil: 24
+Telugu: 24
+Urdu: 24
+
+Therefore, the selector is present for all 23, but full-app translation is NOT complete. Untranslated strings fall back to English. Specialist agricultural content and API results are not all localized. This audit is included to prevent claiming complete translation before it is actually finished.

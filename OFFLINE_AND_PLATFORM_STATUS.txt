@@ -1,0 +1,29 @@
+MATRYVEX – CROSS-PLATFORM OFFLINE FOUNDATION
+
+This update preserves the existing React + Vite frontend and FastAPI backend.
+
+Implemented in this update:
+- Installable Progressive Web App (PWA) manifest for supported Android browsers and Windows browsers.
+- Service worker caches the production app shell and same-origin static assets after the first successful online load.
+- Removed the Google Fonts network import so the interface does not need that external font service.
+- Bundled local reference data for all eight current agricultural residues. Material properties and next-life suggestions can be viewed when the Python API is unavailable or the device is offline.
+- Existing camera capture/upload is retained. Camera permission still requires HTTPS or localhost.
+
+Important limitations – not represented as completed:
+- A PWA is installable on supported Android and Windows browsers; it is not yet a signed native Android APK or Windows installer.
+- Offline voice input is NOT implemented. Browser speech recognition may require internet and cannot be represented as offline.
+- Offline speech output depends on locally installed operating-system voices and language coverage. It is not guaranteed for all 23 languages.
+- The 23-language selector remains, but the existing translation catalogues are incomplete. Most non-Kannada locales translate only core controls; missing text can fall back to English. This is not full-app translation.
+- Camera capture is implemented; automatic image classification still requires a trained model and model assets.
+- The Python FastAPI backend remains a separate service. The offline reference data covers the current eight-material information only.
+
+To install as an app:
+1. Build and host the production frontend over HTTPS (or use localhost during development).
+2. On Android, open the site in Chrome and use Install app / Add to Home screen.
+3. On Windows, open the site in Edge or Chrome and use the Install app icon/menu.
+
+Windows development:
+- Frontend: cd interface; npm.cmd install; npm.cmd run dev
+- Backend (project root): python -m pip install fastapi uvicorn pillow; python -m uvicorn api:app --reload --host 127.0.0.1 --port 8000
+
+This is an offline-capable foundation, not a claim that the complete voice, translation, or image-AI requirements are finished.

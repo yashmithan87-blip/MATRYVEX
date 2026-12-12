@@ -1,0 +1,36 @@
+MATRYVEX PHASE 1 FRONTEND UPDATE
+
+Updated:
+- interface/src/App.jsx
+- interface/src/App.css
+
+Phase 1 includes:
+- Branded animated splash screen
+- Language preference selection for English plus the 22 scheduled Indian languages
+- Five-field role selection
+- Role-oriented workspace landing page
+- Existing manual agricultural material scanner and API request
+- Existing Material Library, Next-Life Engine, Regional Intelligence and MATRYVEX Connect sections
+
+Important implementation status:
+- The selected language is saved in browser localStorage, but full UI translation and speech recognition/text-to-speech for all languages are NOT implemented in this phase.
+- Image-based AI identification is still planned; the scanner remains manual-selection based.
+- Supplier marketplace, payments, revenue accounting and live buyer/seller connections are not implemented by this frontend update.
+- The current FastAPI API is preserved without modification.
+
+Install/run on Windows:
+1. Open PowerShell in MATRYVEX\interface
+2. npm install
+3. npm run dev
+
+Keep the Python API running separately as before.
+
+
+PHASE 1.1 LANGUAGE UPDATE
+- Added a translation lookup layer and connected the interface text to it.
+- Kannada is the first translated locale in this update.
+- The language selector lists English plus all 22 scheduled Indian languages, including Sindhi.
+- The other 21 Indian-language translation catalogues are not yet complete; until they are added, those choices fall back to English. Do not present them as fully translated yet.
+- Changing language from inside the workspace now returns the user to the same workspace and keeps the selected role.
+- Existing Python API calls, material list, scanner, library, and other modules are retained.
+- Build validation: JSX and translation module syntax checked successfully with TypeScript transpilation. A full Vite build could not be run here because Vite dependencies were unavailable. Run npm.cmd install and npm.cmd run build on Windows to verify locally.

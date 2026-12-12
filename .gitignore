@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+interface/node_modules/
+interface/dist/
+*.log
+.DS_Store
+
+# Local repair and backup files
+*.backup
+*.before*
+*.bak
+*damaged_backup*
+*recovery_preview*
+App_backup.*
+*.pyv

@@ -1,0 +1,24 @@
+MATRYVEX INTEGRATED UPDATE
+
+Included in this package:
+- The latest MATRYVEX frontend and existing FastAPI backend/database from the camera-access package.
+- Camera permission request, live preview, photo capture, photo upload, and captured-image preview/removal.
+- English plus all 22 scheduled Indian languages in the selector.
+- Existing translation catalogues from the 23-language package.
+- Kannada camera-action translations and RTL document direction for Urdu, Sindhi and Kashmiri.
+- Existing manual material selection and Next-Life API analysis are preserved.
+
+IMPORTANT LIMITATIONS (not hidden):
+- The other 21 language dictionaries currently translate the core navigation/actions only. Some longer descriptions, specialist text, material-property values and API-returned recommendations remain in English until fully translated.
+- Camera capture is implemented, but this source project does NOT contain a trained image-classification model. A captured photo is previewed; the user still selects one of the eight materials manually before the existing API analysis. Do not describe this as automatic AI identification.
+- Marketplace transactions, payments, live supplier listings and real revenue accounting are not implemented in this source project.
+
+Windows run steps:
+1) Extract the ZIP to a new folder.
+2) In PowerShell, cd to the extracted MATRYVEX_COMPLETE_UPDATE\interface
+3) npm.cmd install
+4) npm.cmd run dev
+5) In a second terminal, cd to the extracted project root and run: python -m pip install fastapi uvicorn pillow
+6) python -m uvicorn api:app --reload --host 127.0.0.1 --port 8000
+
+Camera works on localhost or HTTPS and requires browser permission.
