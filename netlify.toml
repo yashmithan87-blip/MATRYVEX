@@ -1,0 +1,4 @@
+[build]
+  base = "interface"
+  command = "npm run build"
+  publish = "dist"
