@@ -313,7 +313,7 @@ function App() {
           <p className="splash-tagline">{t("Know the Material. Discover Its Next Life.")}</p>
           <div className="splash-rule" />
           <p className="splash-description">{t("Turning agricultural residues into sustainable opportunities.")}</p>
-          <button className="primar-button " onClick={() => setActive("waste scanner")}>{t("Explore materials")} <span>→</span></button>
+          <button className="primar-button " onClick={() => { setActive("Dashboard"); setLanguageReturnStage("roles"); setStage("language"); }}>{t("Explore materials")} <span>→</span></button>
         </div>
         <span className="splash-footer">{t("SCAN · UNDERSTAND · REIMAGINE")}</span>
       </div>
@@ -560,5 +560,6 @@ function App() {
 }
 
 export default App;
+
 
 
